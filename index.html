@@ -346,6 +346,21 @@
       border-bottom: 1px solid var(--rule-light);
     }
 
+    .voice a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent);
+      transition: opacity 0.2s ease;
+    }
+
+    .voice a:hover {
+      opacity: 0.7;
+    }
+
+    .voice a em {
+      color: var(--accent);
+    }
+
     @media (max-width: 600px) {
       :root { font-size: 16px; }
       body { padding: 0 1rem 4rem; }
@@ -405,7 +420,15 @@
       <span class="voice-name" style="color:var(--ink-mute);">Prompt</span>
       <div class="voice-rule"></div>
     </div>
-    <p>What sort of person would write <em>this</em> in October 2025 and this in June 2026? Perhaps more curiously, what the fuck happened in the interim? Speculate as wildly as you wish.</p>
+      <p>
+      What sort of person would write
+      <a href="https://ukb-dt.github.io/o-o/" target="_blank"><em>this</em></a>
+      in October 2025 and
+      <a href="https://ukubona-llc.github.io/state-vector-manifold/" target="_blank"><em>this</em></a>
+      in June 2026?
+      Perhaps more curiously, what the fuck happened in the interim?
+      Speculate as wildly as you wish.
+    </p>
   </section>
 
   <!-- ════ xAI ════ -->
